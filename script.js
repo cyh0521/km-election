@@ -634,6 +634,7 @@ function isCountyPseudoTownName(name) {
 
 // 首頁類別圖示：以職務、議事與投票行為區分九種選舉資料。
 const homeCategoryIcons = {
+    local2026: '<path d="M14 6h27l9 9v43H14zM41 6v11h9M22 45h20M22 51h14"/><path class="category-icon-accent" d="m23 30 7 7 13-14"/>',
     president: "<path d=\"M12 5h40v54H12zM20 49h24\"/><circle cx=\"24\" cy=\"22\" r=\"4\"/><circle cx=\"40\" cy=\"22\" r=\"4\"/><path d=\"M17 38v-3c0-5 3-8 7-8s7 3 7 8v3m2 0v-3c0-5 3-8 7-8s7 3 7 8v3\"/><circle class=\"category-icon-accent\" cx=\"32\" cy=\"12\" r=\"2\"/><path class=\"category-icon-accent\" d=\"M20 42h24\"/>",
     legislator: "<path d=\"M10 6h30l8 8v24M40 6v10h8M17 35h18M17 42h11M10 6v51h21\"/><text x=\"17\" y=\"29\">法</text><circle class=\"category-icon-accent\" cx=\"45\" cy=\"47\" r=\"12\"/><path class=\"category-icon-accent\" d=\"m39 47 4 4 8-9\"/>",
     assembly: "<path d=\"M32 15c-7-5-15-6-24-3v39c9-3 17-2 24 3 7-5 15-6 24-3V12c-9-3-17-2-24 3ZM32 15v39M13 47c5-1 10 0 14 2m10 0c4-2 9-3 14-2\"/><text x=\"13\" y=\"34\">憲</text><path class=\"category-icon-accent\" d=\"M39 24h10M39 31h10M39 38h7\"/>",
@@ -1699,6 +1700,64 @@ function extractCountySummary(text) {
         if (pushState) scrollPageTo(0);
     };
 
+    const local2026Types = ['縣長', '縣議員', '鄉鎮長', '鄉鎮民代表', '村里長'];
+    const local2026Towns = ['金城鎮', '金寧鄉', '金湖鎮', '金沙鎮', '烈嶼鄉', '烏坵鄉'];
+
+    function local2026MenuHTML() {
+        const icons = ['magistrate', 'council', 'mayor', 'representative', 'village'];
+        return `<div class="main-menu-grid is-tile-menu">${local2026Types.map((type, i) =>
+            `<button class="menu-button" type="button" onclick="renderLocal2026('${type}', '', true)">
+                <span class="menu-line-icon" aria-hidden="true">${homeCategoryIcon(icons[i])}</span>
+                <span class="menu-text">${type}</span><span class="menu-arrow" aria-hidden="true">›</span>
+            </button>`).join('')}</div>`;
+    }
+
+    window.renderLocal2026 = function(type, town = '', pushState = true) {
+        if (!type) {
+            updateUrl({view: 'local2026'}, '', '?view=local2026', pushState);
+            updatePageMeta('2026地方公職人員選舉', '選擇2026年金門地方公職人員選舉類別。');
+            appState.currentLevel = 'local2026';
+            appState.chartInstances.forEach(chart => chart.destroy());
+            appState.chartInstances = [];
+            for (const breadcrumb of [dom.breadcrumb, dom.breadcrumbBottom]) {
+                breadcrumb.style.display = '';
+                breadcrumb.innerHTML = `<span onclick="renderMainMenu(true)">首頁</span> / <span class="active">2026地方公職人員選舉</span>`;
+            }
+            dom.content.innerHTML = `<div class="main-section"><div class="menu-section-title">2026地方公職人員選舉</div>${local2026MenuHTML()}</div>`;
+            if (pushState) scrollPageTo(0);
+            return;
+        }
+        if (!local2026Types.includes(type)) { renderMainMenu(pushState); return; }
+        if (!local2026Towns.includes(town)) town = '';
+        updateUrl({view: 'local2026', type, town}, '',
+            `?view=local2026&type=${encodeURIComponent(type)}${town ? `&town=${encodeURIComponent(town)}` : ''}`, pushState);
+        updatePageMeta(`2026地方公職人員選舉｜${town}${type}`, '2026年金門地方公職人員選舉結果。');
+        appState.currentLevel = 'local2026';
+        appState.chartInstances.forEach(chart => chart.destroy());
+        appState.chartInstances = [];
+        const breadcrumbHTML = `<span onclick="renderMainMenu(true)">首頁</span> / <span onclick="renderLocal2026('', '', true)">2026地方公職人員選舉</span> / <span onclick="renderLocal2026('${type}', '', true)">${type}</span>${town ? ` / <span class="active">${town}</span>` : ''}`;
+        for (const breadcrumb of [dom.breadcrumb, dom.breadcrumbBottom]) {
+            breadcrumb.style.display = '';
+            breadcrumb.innerHTML = breadcrumbHTML;
+        }
+        let html = `<div class="main-section"><div class="menu-section-title">2026年 ${town}${type}${type === '村里長' && !town ? '：請選擇鄉鎮' : '選舉'}</div>`;
+        if (type === '村里長' && !town) {
+            html += `<div class="main-menu-grid township-submenu">${local2026Towns.map(t =>
+                `<button class="menu-button" type="button" onclick="renderLocal2026('村里長', '${t}', true)">
+                    <span class="menu-icon" aria-hidden="true">${administrativeMenuIcon(t)}</span>
+                    <span class="menu-text">${t}</span><span class="menu-chevron" aria-hidden="true">›</span>
+                </button>`).join('')}</div></div>`;
+        } else {
+            const elections = availableElections.filter(e => String(e.year) === '2026' && e.type === type
+                && (!town || e.uiName.includes(town)));
+            html += `</div>${elections.length ? `<div class="election-list-grid">${elections.map(generateSummaryCardHTML).join('')}</div>`
+                : '<div class="loading-state">目前尚無此類別的2026年選舉資料。</div>'}`;
+        }
+        dom.content.innerHTML = html;
+        if (pushState) scrollPageTo(0);
+        else setTimeout(() => scrollPageTo(history.state?.scrollY || 0), 0);
+    };
+
     window.renderMainMenu = function(pushState = true) { 
         
         const url = `?view=main`;
@@ -1737,7 +1796,12 @@ function extractCountySummary(text) {
 	            <div class="home-recent-tabs home-browse-title">
 	                <div class="home-recent-tab is-static is-active">選舉及公投類別</div>
 	            </div>
-            <div class="main-menu-grid is-home is-tile-menu">`;
+            <div class="main-menu-grid is-home is-tile-menu">
+                <button class="menu-button menu-button--local2026" type="button" onclick="renderLocal2026('', '', true)">
+                    <span class="menu-line-icon" aria-hidden="true">${homeCategoryIcon('local2026')}</span>
+                    <span class="menu-text">2026地方公職人員選舉</span>
+                    <span class="menu-arrow" aria-hidden="true">›</span>
+                </button>`;
         
     electionCategories.forEach((cat) => {
         // 判斷：如果是公民投票或立法委員，點擊時執行對應的 SubMenu
@@ -2998,6 +3062,11 @@ dom.breadcrumb.innerHTML = html;
 
     if (params.view === 'candidateHistory') {
         renderCandidateHistory(params.candidateId || '', pushState);
+        return;
+    }
+
+    if (params.view === 'local2026') {
+        renderLocal2026(params.type, params.town || '', pushState);
         return;
     }
 
