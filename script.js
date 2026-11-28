@@ -1715,15 +1715,15 @@ function extractCountySummary(text) {
     window.renderLocal2026 = function(type, town = '', pushState = true) {
         if (!type) {
             updateUrl({view: 'local2026'}, '', '?view=local2026', pushState);
-            updatePageMeta('2026地方公職人員選舉', '選擇2026年金門地方公職人員選舉類別。');
+            updatePageMeta('2026 地方公職人員選舉', '選擇2026年金門地方公職人員選舉類別。');
             appState.currentLevel = 'local2026';
             appState.chartInstances.forEach(chart => chart.destroy());
             appState.chartInstances = [];
             for (const breadcrumb of [dom.breadcrumb, dom.breadcrumbBottom]) {
                 breadcrumb.style.display = '';
-                breadcrumb.innerHTML = `<span onclick="renderMainMenu(true)">首頁</span> / <span class="active">2026地方公職人員選舉</span>`;
+                breadcrumb.innerHTML = `<span onclick="renderMainMenu(true)">首頁</span> / <span class="active">2026 地方公職人員選舉</span>`;
             }
-            dom.content.innerHTML = `<div class="main-section"><div class="menu-section-title">2026地方公職人員選舉</div>${local2026MenuHTML()}</div>`;
+            dom.content.innerHTML = `<div class="main-section"><div class="menu-section-title">2026 地方公職人員選舉</div>${local2026MenuHTML()}</div>`;
             if (pushState) scrollPageTo(0);
             return;
         }
@@ -1731,11 +1731,11 @@ function extractCountySummary(text) {
         if (!local2026Towns.includes(town)) town = '';
         updateUrl({view: 'local2026', type, town}, '',
             `?view=local2026&type=${encodeURIComponent(type)}${town ? `&town=${encodeURIComponent(town)}` : ''}`, pushState);
-        updatePageMeta(`2026地方公職人員選舉｜${town}${type}`, '2026年金門地方公職人員選舉結果。');
+        updatePageMeta(`2026 地方公職人員選舉｜${town}${type}`, '2026年金門地方公職人員選舉結果。');
         appState.currentLevel = 'local2026';
         appState.chartInstances.forEach(chart => chart.destroy());
         appState.chartInstances = [];
-        const breadcrumbHTML = `<span onclick="renderMainMenu(true)">首頁</span> / <span onclick="renderLocal2026('', '', true)">2026地方公職人員選舉</span> / <span onclick="renderLocal2026('${type}', '', true)">${type}</span>${town ? ` / <span class="active">${town}</span>` : ''}`;
+        const breadcrumbHTML = `<span onclick="renderMainMenu(true)">首頁</span> / <span onclick="renderLocal2026('', '', true)">2026 地方公職人員選舉</span> / <span onclick="renderLocal2026('${type}', '', true)">${type}</span>${town ? ` / <span class="active">${town}</span>` : ''}`;
         for (const breadcrumb of [dom.breadcrumb, dom.breadcrumbBottom]) {
             breadcrumb.style.display = '';
             breadcrumb.innerHTML = breadcrumbHTML;
@@ -1800,7 +1800,7 @@ function extractCountySummary(text) {
             <div class="main-menu-grid is-home is-tile-menu">
                 <button class="menu-button menu-button--local2026" type="button" onclick="renderLocal2026('', '', true)">
                     <span class="menu-line-icon" aria-hidden="true">${homeCategoryIcon('local2026')}</span>
-                    <span class="menu-text">2026地方公職人員選舉</span>
+                    <span class="menu-text">2026 地方公職人員選舉</span>
                     <span class="menu-arrow" aria-hidden="true">›</span>
                 </button>`;
         
