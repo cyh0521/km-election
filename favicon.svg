@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#F8F8F3"/>
+  <defs>
+    <clipPath id="mountain-crop"><rect x="6" y="6" width="52" height="52" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#mountain-crop)">
+  <g transform="translate(-12 -13) scale(.72)">
+    <polygon fill="#276B60" points="0,83 13,79 25,73 39,72 51,64 61,49 69,41 77,47 87,62 100,70 100,77 87,69 77,54 69,48 61,56 51,71 39,79 25,80 13,86 0,90"/>
+    <polygon fill="#BF674A" opacity=".75" points="0,95 16,90 31,84 45,83 58,73 70,61 82,70 100,79 100,83 82,74 70,65 58,77 45,87 31,88 16,94 0,99"/>
+  </g>
+  </g>
+</svg>
