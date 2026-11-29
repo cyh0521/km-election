@@ -2658,6 +2658,7 @@ html .card[id^="card-"] {
 
 .top-summary-grid {
     gap: 16px;
+    grid-template-columns: minmax(0, 520px);
 }
 
 .summary-panel {

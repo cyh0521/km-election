@@ -2390,12 +2390,7 @@ window.renderCounty = function(shouldScroll = true, pushState = true) {
         if (!shouldScroll) {
             // 更新排序內容 (不捲動)
             
-            // 1. 更新上方總表 (如果是鄉鎮長，或非地方型選舉)
-            if (isTownshipMayor || shouldRenderCounty) {
-                 updateTableContent('county-main', candidates, metadata.validVotes, true, currentYear, isPartyList);
-            }
-            
-            // 2. 更新下方列表
+            // 更新下方列表
             if (isTownshipMayor) {
                 // 鄉鎮長：更新村里列表
                 const townName = appState.data.townOrder[0];
@@ -2444,20 +2439,15 @@ window.renderCounty = function(shouldScroll = true, pushState = true) {
             <div class="section-header"><span class="section-title">${displayElectionName(appState.electionName)}</span></div>
         `;
         
-        // 上方總計區塊邏輯：
-        // 1. 如果是鄉鎮長選舉，顯示「全鄉鎮開票結果」
-        // 2. 如果不是地方型選舉 (e.g. 縣長、立委)，顯示「全縣開票結果」
-        // 3. 其他地方型 (e.g. 村里長) 隱藏此區塊
+        // 顯示此層投票概況，票數卡由下方的下一層級列表提供。
         
         if (isTownshipMayor) {
             html += `<div class="top-summary-grid">
                 ${generateSummaryPanelHTML(candidates, metadata, "全鄉鎮")}
-                ${generateCardHTML('county-main', '全鄉鎮開票結果', candidates, metadata, false, false, true, false, null, true, currentYear)} 
             </div>`;
         } else if (shouldRenderCounty) {
             html += `<div class="top-summary-grid">
-                ${generateSummaryPanelHTML(candidates, metadata, "全縣")}
-                ${generateCardHTML('county-main', '全縣開票結果', candidates, metadata, false, false, true, false, null, true, currentYear)} 
+                ${generateSummaryPanelHTML(candidates, metadata, electionType === '縣議員' ? '全選區' : '全縣')}
             </div>`;
         }
 
@@ -2530,8 +2520,6 @@ window.renderCounty = function(shouldScroll = true, pushState = true) {
         const isPartyList = isPartyListElection(appState.electionName);
         
         if (!shouldScroll) {
-            updateTableContent('town-main', candidates, townMetadata.validVotes, true, currentYear, isPartyList);
-
             const shouldRenderVillages =
                 displayLevels.includes(ADMIN_LEVEL.VILLAGE) &&
                 Object.keys(townData.villages || {}).length > 0;
@@ -2577,7 +2565,7 @@ window.renderCounty = function(shouldScroll = true, pushState = true) {
             <div class="section-header"><span class="section-title">${displayElectionName(appState.electionName)}</span></div>
             <div class="top-summary-grid">
                 ${generateSummaryPanelHTML(candidates, townMetadata, townName)}
-                ${generateCardHTML('town-main', `${townName}開票結果`, candidates, townMetadata, false, false, true, false, null, true, currentYear)} </div>
+            </div>
         </div>`;
         
         const shouldRenderVillages = displayLevels.includes(ADMIN_LEVEL.VILLAGE) && Object.keys(townData.villages || {}).length > 0; 
@@ -2627,7 +2615,6 @@ window.renderCounty = function(shouldScroll = true, pushState = true) {
         const isPartyList = isPartyListElection(appState.electionName);
 
         if (!shouldScroll) {
-            updateTableContent('village-main', candidates, villageMetadata.validVotes, true, currentYear, isPartyList);
             let index = 0;
             for (const station of vData.stations?.values() || []) {
                 updateTableContent(`station-${index++}`, getSortedCandidates(station.candidates), station.validVotes, true, currentYear, isPartyList);
@@ -2663,7 +2650,6 @@ window.renderCounty = function(shouldScroll = true, pushState = true) {
             <div class="section-header"><span class="section-title">${displayElectionName(appState.electionName)}</span></div>
             <div class="top-summary-grid">
                 ${generateSummaryPanelHTML(candidates, villageMetadata, villageName)}
-                ${generateCardHTML('village-main', `${villageName}開票結果`, candidates, villageMetadata, false, false, true, false, null, true, currentYear)}
             </div>
         </div>`;
 
@@ -2898,7 +2884,7 @@ dom.breadcrumb.innerHTML = html;
         
         let html = `
         <div class="summary-panel">
-            <h3>投票概況 (${title})</h3>
+            <h3>${title === '全選區' ? '投票概況（全選區）' : `投票概況 (${title})`}</h3>
             ${subtitleHtml} <ul class="summary-list">
                 ${extraRows}
                 <li><span>投票率</span><span class="stat-value" style="color:var(--brand-red);">${turnoutRate}%</span></li>
