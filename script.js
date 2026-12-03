@@ -88,7 +88,7 @@ function scrollPageTo(y) {
 
 // ================= SEO：動態更新頁面 Meta =================
 function updatePageMeta(title, description) {
-    const siteName = '金門政治山';
+    const siteName = '金門政治山︱最完整的金門選舉資料庫';
 
     // <title>
     document.title = title ? `${title} | ${siteName}` : siteName;
@@ -473,6 +473,7 @@ function updatePageMeta(title, description) {
         {file: "elections/I/I2006E-4.csv",year: "2006",type: "村里長",uiName: "2006年 烈嶼鄉上林村長選舉",summaryData: null},
         {file: "elections/I/I2006E-5.csv",year: "2006",type: "村里長",uiName: "2006年 烈嶼鄉上岐村長選舉",summaryData: null},
 
+        {file: "elections/J/J2026-A22.csv", year: "2026", type: "全國性公投", uiName: "2026年 全國性公投第22案（廢除非核家園）",summaryData: null},
         {file: "elections/J/J2025-A21.csv", year: "2025", type: "全國性公投", uiName: "2025年 全國性公投第21案（核三延役）",summaryData: null},
         {file: "elections/J/J2022-B01.csv", year: "2022", type: "全國性公投", uiName: "2022年 修憲複決第1案（18歲公民權）",summaryData: null},
         {file: "elections/J/J2021-A20.csv", year: "2021", type: "全國性公投", uiName: "2021年 全國性公投第20案（天然氣接收站遷離藻礁海岸）",summaryData: null},
@@ -838,7 +839,10 @@ function administrativeMenuIcon(town, village = '') {
             election: params.get('election'),
             town: params.get('town'),
             village: params.get('village'),
-            candidateId: params.get('candidateId')
+            candidateId: params.get('candidateId'),
+            file: params.get('file'), candidate: params.get('candidate'),
+            level: params.get('level'), sort: params.get('sort'), metric: params.get('metric'),
+            q: params.get('q'), direction: params.get('direction')
         };
     }
 
@@ -1035,6 +1039,21 @@ function normalizeText(str) {
             ${historyHtml}
         `;
         
+        const analysisElection = availableElections.find(e => e.uiName === appState.electionName && e.year === '2026' && ['縣長', '縣議員', '鄉鎮長', '鄉鎮民代表', '村里長'].includes(e.type));
+        const analysisCandidate = analysisElection?.summaryData?.allCandidates?.find(c => c.name === name);
+        if (analysisCandidate) {
+            const link = document.createElement('a');
+            link.className = 'ca-link';
+            link.href = '?' + new URLSearchParams({view: 'candidateAnalysis', file: analysisElection.file, candidate: analysisCandidate.number});
+            link.textContent = '分析本次得票分布';
+            link.onclick = event => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                closeModal();
+                renderCandidateAnalysis({file: analysisElection.file, candidate: analysisCandidate.number});
+            };
+            modalBody.prepend(link);
+        }
         modal.classList.add('active');
         document.body.style.overflow = 'hidden'; 
     };
@@ -1701,11 +1720,17 @@ function extractCountySummary(text) {
     };
 
     const local2026Types = ['縣長', '縣議員', '鄉鎮長', '鄉鎮民代表', '村里長'];
+    window.renderCandidateAnalysis = function(params = {}, pushState = true) {
+        appState.currentLevel = 'candidateAnalysis';
+        appState.chartInstances.forEach(chart => chart.destroy());
+        appState.chartInstances = [];
+        window.CandidateAnalysis.open(params, availableElections, pushState);
+    };
     const local2026Towns = ['金城鎮', '金寧鄉', '金湖鎮', '金沙鎮', '烈嶼鄉', '烏坵鄉'];
 
     function local2026MenuHTML() {
         const icons = ['magistrate', 'council', 'mayor', 'representative', 'village'];
-        return `<div class="main-menu-grid is-tile-menu">${local2026Types.map((type, i) =>
+        return `<a class="ca-entry" href="?view=candidateAnalysis"><span><strong>候選人得票查詢</strong><small>依姓名查詢各地得票</small></span><span>開始查詢</span></a><div class="main-menu-grid is-tile-menu">${local2026Types.map((type, i) =>
             `<button class="menu-button" type="button" onclick="renderLocal2026('${type}', '', true)">
                 <span class="menu-line-icon" aria-hidden="true">${homeCategoryIcon(icons[i])}</span>
                 <span class="menu-text">${type}</span><span class="menu-arrow" aria-hidden="true">›</span>
@@ -3044,6 +3069,11 @@ dom.breadcrumb.innerHTML = html;
 
     if (params.view === 'main') {
         renderMainMenu(pushState);
+        return;
+    }
+
+    if (params.view === 'candidateAnalysis') {
+        renderCandidateAnalysis(params, pushState);
         return;
     }
 

@@ -1,0 +1,2774 @@
+{
+  "definition": "同一職務連續當選且2026當選；縣議員允許選區變動；補選勝選計入一次；資料最早端仍連續者為下限",
+  "issues": [
+    {
+      "file": "elections/G/G2023F.csv",
+      "issue": "缺當選標記，以最高票推定",
+      "winner": [
+        "蔡金照"
+      ]
+    },
+    {
+      "file": "elections/G/G2003C.csv",
+      "issue": "缺當選標記，以最高票推定",
+      "winner": [
+        "李成義"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "name": "蔡水游",
+      "id": "269",
+      "type": "縣議員",
+      "office": "縣議員第2選區",
+      "count": 8,
+      "years": [
+        1998,
+        2002,
+        2005,
+        2009,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 1994,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F1994-D5.csv",
+          "elections/F/F1994-D4.csv",
+          "elections/F/F1994-D3.csv",
+          "elections/F/F1994-D2.csv",
+          "elections/F/F1994-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv",
+        "elections/F/F2018-D3.csv",
+        "elections/F/F2018-D2.csv",
+        "elections/F/F2018-D1.csv",
+        "elections/F/F2014-D3.csv",
+        "elections/F/F2014-D2.csv",
+        "elections/F/F2014-D1.csv",
+        "elections/F/F2009-D2.csv",
+        "elections/F/F2009-D1.csv",
+        "elections/F/F2005.csv",
+        "elections/F/F2002.csv",
+        "elections/F/F1998.csv"
+      ]
+    },
+    {
+      "name": "林建進",
+      "id": "423",
+      "type": "村里長",
+      "office": "烈嶼鄉上林村長",
+      "count": 6,
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/I/I2026E-4.csv",
+        "elections/I/I2022E-4.csv",
+        "elections/I/I2018E-4.csv",
+        "elections/I/I2014E-4.csv",
+        "elections/I/I2010E-4.csv",
+        "elections/I/I2006E-4.csv"
+      ]
+    },
+    {
+      "name": "吳福全",
+      "id": "24",
+      "type": "鄉鎮民代表",
+      "office": "烈嶼鄉民代表",
+      "count": 6,
+      "years": [
+        2006,
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": false,
+      "stop": null,
+      "sources": [
+        "elections/H/H2026E.csv",
+        "elections/H/H2022E.csv",
+        "elections/H/H2018E.csv",
+        "elections/H/H2014E.csv",
+        "elections/H/H2010E.csv",
+        "elections/H/H2006E.csv"
+      ]
+    },
+    {
+      "name": "楊雨川",
+      "id": "375",
+      "type": "村里長",
+      "office": "金城鎮西門里長",
+      "count": 5,
+      "years": [
+        2012,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2010,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2010A-3.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026A-3.csv",
+        "elections/I/I2022A-3.csv",
+        "elections/I/I2018A-3.csv",
+        "elections/I/I2014A-3.csv",
+        "elections/I/I2012A-3.csv"
+      ]
+    },
+    {
+      "name": "許明吉",
+      "id": "417",
+      "type": "村里長",
+      "office": "金寧鄉后盤村長",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/I/I2026B-6.csv",
+        "elections/I/I2022B-6.csv",
+        "elections/I/I2018B-6.csv",
+        "elections/I/I2014B-6.csv",
+        "elections/I/I2010B-6.csv"
+      ]
+    },
+    {
+      "name": "陳晚開",
+      "id": "405",
+      "type": "村里長",
+      "office": "金湖鎮山外里長",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/I/I2026C-2.csv",
+        "elections/I/I2022C-2.csv",
+        "elections/I/I2018C-2.csv",
+        "elections/I/I2014C-2.csv",
+        "elections/I/I2010C-2.csv"
+      ]
+    },
+    {
+      "name": "陳偃武",
+      "id": "407",
+      "type": "村里長",
+      "office": "金湖鎮正義里長",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": false,
+      "stop": null,
+      "sources": [
+        "elections/I/I2026C-7.csv",
+        "elections/I/I2022C-7.csv",
+        "elections/I/I2018C-7.csv",
+        "elections/I/I2014C-7.csv",
+        "elections/I/I2010C-7.csv"
+      ]
+    },
+    {
+      "name": "周家才",
+      "id": "401",
+      "type": "村里長",
+      "office": "金沙鎮浦山里長",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/I/I2026D-3.csv",
+        "elections/I/I2022D-3.csv",
+        "elections/I/I2018D-3.csv",
+        "elections/I/I2014D-3.csv",
+        "elections/I/I2010D-3.csv"
+      ]
+    },
+    {
+      "name": "楊恭勤",
+      "id": "400",
+      "type": "村里長",
+      "office": "金沙鎮官嶼里長",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": false,
+      "stop": null,
+      "sources": [
+        "elections/I/I2026D-5.csv",
+        "elections/I/I2022D-5.csv",
+        "elections/I/I2018D-5.csv",
+        "elections/I/I2014D-5.csv",
+        "elections/I/I2010D-5.csv"
+      ]
+    },
+    {
+      "name": "洪天南",
+      "id": "422",
+      "type": "村里長",
+      "office": "烈嶼鄉上岐村長",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2006,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2006E-5.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026E-5.csv",
+        "elections/I/I2022E-5.csv",
+        "elections/I/I2018E-5.csv",
+        "elections/I/I2014E-5.csv",
+        "elections/I/I2010E-5.csv"
+      ]
+    },
+    {
+      "name": "黃聰成",
+      "id": "235",
+      "type": "鄉鎮民代表",
+      "office": "金沙鎮民代表",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/H/H2026D.csv",
+        "elections/H/H2022D.csv",
+        "elections/H/H2018D.csv",
+        "elections/H/H2014D.csv",
+        "elections/H/H2010D.csv"
+      ]
+    },
+    {
+      "name": "周水土",
+      "id": "58",
+      "type": "鄉鎮民代表",
+      "office": "金沙鎮民代表",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/H/H2026D.csv",
+        "elections/H/H2022D.csv",
+        "elections/H/H2018D.csv",
+        "elections/H/H2014D.csv",
+        "elections/H/H2010D.csv"
+      ]
+    },
+    {
+      "name": "林麗芬",
+      "id": "82",
+      "type": "鄉鎮民代表",
+      "office": "金湖鎮民代表",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": false,
+      "stop": null,
+      "sources": [
+        "elections/H/H2026C.csv",
+        "elections/H/H2022C.csv",
+        "elections/H/H2018C.csv",
+        "elections/H/H2014C.csv",
+        "elections/H/H2010C.csv"
+      ]
+    },
+    {
+      "name": "楊水信",
+      "id": "236",
+      "type": "鄉鎮民代表",
+      "office": "金寧鄉民代表",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/H/H2026B.csv",
+        "elections/H/H2022B.csv",
+        "elections/H/H2018B.csv",
+        "elections/H/H2014B.csv",
+        "elections/H/H2010B.csv"
+      ]
+    },
+    {
+      "name": "郭永隆",
+      "id": "161",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/H/H2026A.csv",
+        "elections/H/H2022A.csv",
+        "elections/H/H2018A.csv",
+        "elections/H/H2014A.csv",
+        "elections/H/H2010A.csv"
+      ]
+    },
+    {
+      "name": "蘇碧浯",
+      "id": "301",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/H/H2026A.csv",
+        "elections/H/H2022A.csv",
+        "elections/H/H2018A.csv",
+        "elections/H/H2014A.csv",
+        "elections/H/H2010A.csv"
+      ]
+    },
+    {
+      "name": "李錫瑜",
+      "id": "50",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/H/H2026A.csv",
+        "elections/H/H2022A.csv",
+        "elections/H/H2018A.csv",
+        "elections/H/H2014A.csv",
+        "elections/H/H2010A.csv"
+      ]
+    },
+    {
+      "name": "陳天成",
+      "id": "166",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 5,
+      "years": [
+        2010,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": true,
+      "earliestIncumbent": true,
+      "stop": null,
+      "sources": [
+        "elections/H/H2026A.csv",
+        "elections/H/H2022A.csv",
+        "elections/H/H2018A.csv",
+        "elections/H/H2014A.csv",
+        "elections/H/H2010A.csv"
+      ]
+    },
+    {
+      "name": "唐麗輝",
+      "id": "106",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 5,
+      "years": [
+        2009,
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2005,
+        "reason": "落選",
+        "sources": [
+          "elections/F/F2005.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv",
+        "elections/F/F2018-D3.csv",
+        "elections/F/F2018-D2.csv",
+        "elections/F/F2018-D1.csv",
+        "elections/F/F2014-D3.csv",
+        "elections/F/F2014-D2.csv",
+        "elections/F/F2014-D1.csv",
+        "elections/F/F2009-D2.csv",
+        "elections/F/F2009-D1.csv"
+      ]
+    },
+    {
+      "name": "許績才",
+      "id": "353",
+      "type": "村里長",
+      "office": "金城鎮北門里長",
+      "count": 4,
+      "years": [
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2010,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2010A-4.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026A-4.csv",
+        "elections/I/I2022A-4.csv",
+        "elections/I/I2018A-4.csv",
+        "elections/I/I2014A-4.csv"
+      ]
+    },
+    {
+      "name": "楊龍傳",
+      "id": "419",
+      "type": "村里長",
+      "office": "金寧鄉榜林村長",
+      "count": 4,
+      "years": [
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2010,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2010B-4.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026B-4.csv",
+        "elections/I/I2022B-4.csv",
+        "elections/I/I2018B-4.csv",
+        "elections/I/I2014B-4.csv"
+      ]
+    },
+    {
+      "name": "陳賜發",
+      "id": "388",
+      "type": "村里長",
+      "office": "金沙鎮三山里長",
+      "count": 4,
+      "years": [
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2010,
+        "reason": "落選",
+        "sources": [
+          "elections/I/I2010D-6.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026D-6.csv",
+        "elections/I/I2022D-6.csv",
+        "elections/I/I2018D-6.csv",
+        "elections/I/I2014D-6.csv"
+      ]
+    },
+    {
+      "name": "方駿洋",
+      "id": "1",
+      "type": "鄉鎮民代表",
+      "office": "烈嶼鄉民代表",
+      "count": 4,
+      "years": [
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2010,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2010E.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026E.csv",
+        "elections/H/H2022E.csv",
+        "elections/H/H2018E.csv",
+        "elections/H/H2014E.csv"
+      ]
+    },
+    {
+      "name": "翁明惠",
+      "id": "118",
+      "type": "鄉鎮民代表",
+      "office": "金寧鄉民代表",
+      "count": 4,
+      "years": [
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2010,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2010B.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026B.csv",
+        "elections/H/H2022B.csv",
+        "elections/H/H2018B.csv",
+        "elections/H/H2014B.csv"
+      ]
+    },
+    {
+      "name": "林金英",
+      "id": "68",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 4,
+      "years": [
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2010,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2010A.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026A.csv",
+        "elections/H/H2022A.csv",
+        "elections/H/H2018A.csv",
+        "elections/H/H2014A.csv"
+      ]
+    },
+    {
+      "name": "周子傑",
+      "id": "57",
+      "type": "縣議員",
+      "office": "縣議員第2選區",
+      "count": 4,
+      "years": [
+        2014,
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": true,
+      "stop": {
+        "year": 2009,
+        "reason": "落選",
+        "sources": [
+          "elections/F/F2009-D2.csv",
+          "elections/F/F2009-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv",
+        "elections/F/F2018-D3.csv",
+        "elections/F/F2018-D2.csv",
+        "elections/F/F2018-D1.csv",
+        "elections/F/F2014-D3.csv",
+        "elections/F/F2014-D2.csv",
+        "elections/F/F2014-D1.csv"
+      ]
+    },
+    {
+      "name": "顏士強",
+      "id": "384",
+      "type": "村里長",
+      "office": "金城鎮賢庵里長",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2014A-5.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026A-5.csv",
+        "elections/I/I2022A-5.csv",
+        "elections/I/I2018A-5.csv"
+      ]
+    },
+    {
+      "name": "黃延良",
+      "id": "381",
+      "type": "村里長",
+      "office": "金城鎮金水里長",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2014A-6.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026A-6.csv",
+        "elections/I/I2022A-6.csv",
+        "elections/I/I2018A-6.csv"
+      ]
+    },
+    {
+      "name": "戴德強",
+      "id": "383",
+      "type": "村里長",
+      "office": "金城鎮珠沙里長",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "落選",
+        "sources": [
+          "elections/I/I2014A-8.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026A-8.csv",
+        "elections/I/I2022A-8.csv",
+        "elections/I/I2018A-8.csv"
+      ]
+    },
+    {
+      "name": "李開陣",
+      "id": "347",
+      "type": "村里長",
+      "office": "金寧鄉古寧村長",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2014B-1.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026B-1.csv",
+        "elections/I/I2022B-1.csv",
+        "elections/I/I2018B-1.csv"
+      ]
+    },
+    {
+      "name": "許三進",
+      "id": "416",
+      "type": "村里長",
+      "office": "金寧鄉安美村長",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2014B-2.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026B-2.csv",
+        "elections/I/I2022B-2.csv",
+        "elections/I/I2018B-2.csv"
+      ]
+    },
+    {
+      "name": "黃建忠",
+      "id": "413",
+      "type": "村里長",
+      "office": "金湖鎮溪湖里長",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "落選",
+        "sources": [
+          "elections/I/I2014C-3.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026C-3.csv",
+        "elections/I/I2022C-3.csv",
+        "elections/I/I2018C-3.csv"
+      ]
+    },
+    {
+      "name": "陳錦章",
+      "id": "411",
+      "type": "村里長",
+      "office": "金湖鎮新湖里長",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2014C-6.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026C-6.csv",
+        "elections/I/I2022C-6.csv",
+        "elections/I/I2018C-6.csv"
+      ]
+    },
+    {
+      "name": "莊金蓮",
+      "id": "431",
+      "type": "村里長",
+      "office": "烏坵鄉小坵村長",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2014F-2.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026F-2.csv",
+        "elections/I/I2022F-2.csv",
+        "elections/I/I2018F-2.csv"
+      ]
+    },
+    {
+      "name": "林長征",
+      "id": "70",
+      "type": "鄉鎮民代表",
+      "office": "烈嶼鄉民代表",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "落選",
+        "sources": [
+          "elections/H/H2014E.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026E.csv",
+        "elections/H/H2022E.csv",
+        "elections/H/H2018E.csv"
+      ]
+    },
+    {
+      "name": "林長耕",
+      "id": "71",
+      "type": "鄉鎮民代表",
+      "office": "烈嶼鄉民代表",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2014E.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026E.csv",
+        "elections/H/H2022E.csv",
+        "elections/H/H2018E.csv"
+      ]
+    },
+    {
+      "name": "張成爵",
+      "id": "130",
+      "type": "鄉鎮民代表",
+      "office": "金沙鎮民代表",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2014D.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026D.csv",
+        "elections/H/H2022D.csv",
+        "elections/H/H2018D.csv"
+      ]
+    },
+    {
+      "name": "呂寶玉",
+      "id": "28",
+      "type": "鄉鎮民代表",
+      "office": "金沙鎮民代表",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2014D.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026D.csv",
+        "elections/H/H2022D.csv",
+        "elections/H/H2018D.csv"
+      ]
+    },
+    {
+      "name": "林嘉森",
+      "id": "79",
+      "type": "鄉鎮民代表",
+      "office": "金湖鎮民代表",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2014C.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026C.csv",
+        "elections/H/H2022C.csv",
+        "elections/H/H2018C.csv"
+      ]
+    },
+    {
+      "name": "陳秀卿",
+      "id": "187",
+      "type": "鄉鎮民代表",
+      "office": "金湖鎮民代表",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2014C.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026C.csv",
+        "elections/H/H2022C.csv",
+        "elections/H/H2018C.csv"
+      ]
+    },
+    {
+      "name": "陳孝融",
+      "id": "181",
+      "type": "鄉鎮民代表",
+      "office": "金寧鄉民代表",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2014B.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026B.csv",
+        "elections/H/H2022B.csv",
+        "elections/H/H2018B.csv"
+      ]
+    },
+    {
+      "name": "黃文欣",
+      "id": "222",
+      "type": "鄉鎮民代表",
+      "office": "金寧鄉民代表",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2014B.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026B.csv",
+        "elections/H/H2022B.csv",
+        "elections/H/H2018B.csv"
+      ]
+    },
+    {
+      "name": "莊振源",
+      "id": "144",
+      "type": "鄉鎮民代表",
+      "office": "金寧鄉民代表",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2014B.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026B.csv",
+        "elections/H/H2022B.csv",
+        "elections/H/H2018B.csv"
+      ]
+    },
+    {
+      "name": "洪允典",
+      "id": "83",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": true,
+      "stop": {
+        "year": 2014,
+        "reason": "落選",
+        "sources": [
+          "elections/F/F2014-D3.csv",
+          "elections/F/F2014-D2.csv",
+          "elections/F/F2014-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv",
+        "elections/F/F2018-D3.csv",
+        "elections/F/F2018-D2.csv",
+        "elections/F/F2018-D1.csv"
+      ]
+    },
+    {
+      "name": "董森堡",
+      "id": "255",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 3,
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2014,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2014-D3.csv",
+          "elections/F/F2014-D2.csv",
+          "elections/F/F2014-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv",
+        "elections/F/F2018-D3.csv",
+        "elections/F/F2018-D2.csv",
+        "elections/F/F2018-D1.csv"
+      ]
+    },
+    {
+      "name": "周偉義",
+      "id": "373",
+      "type": "村里長",
+      "office": "金城鎮東門里長",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2018A-1.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026A-1.csv",
+        "elections/I/I2022A-1.csv"
+      ]
+    },
+    {
+      "name": "吳孟霖",
+      "id": "404",
+      "type": "村里長",
+      "office": "金湖鎮新市里長",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2018C-1.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026C-1.csv",
+        "elections/I/I2022C-1.csv"
+      ]
+    },
+    {
+      "name": "蔡懷芝",
+      "id": "410",
+      "type": "村里長",
+      "office": "金湖鎮瓊林里長",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2018C-8.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026C-8.csv",
+        "elections/I/I2022C-8.csv"
+      ]
+    },
+    {
+      "name": "黃添丁",
+      "id": "397",
+      "type": "村里長",
+      "office": "金沙鎮西園里長",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2018D-4.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026D-4.csv",
+        "elections/I/I2022D-4.csv"
+      ]
+    },
+    {
+      "name": "陳文傑",
+      "id": "394",
+      "type": "村里長",
+      "office": "金沙鎮光前里長",
+      "count": 2,
+      "years": [
+        2024,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "落選",
+        "sources": [
+          "elections/I/I2022D-8.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026D-8.csv",
+        "elections/I/I2024D-8.csv"
+      ]
+    },
+    {
+      "name": "羅天升",
+      "id": "427",
+      "type": "村里長",
+      "office": "烈嶼鄉林湖村長",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2018E-1.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026E-1.csv",
+        "elections/I/I2022E-1.csv"
+      ]
+    },
+    {
+      "name": "洪安慶",
+      "id": "428",
+      "type": "村里長",
+      "office": "烈嶼鄉黃埔村長",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2018E-2.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026E-2.csv",
+        "elections/I/I2022E-2.csv"
+      ]
+    },
+    {
+      "name": "孫先雄",
+      "id": "425",
+      "type": "村里長",
+      "office": "烈嶼鄉西口村長",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2018E-3.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026E-3.csv",
+        "elections/I/I2022E-3.csv"
+      ]
+    },
+    {
+      "name": "林有進",
+      "id": "65",
+      "type": "村里長",
+      "office": "烏坵鄉大坵村長",
+      "count": 2,
+      "years": [
+        2023,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2022F-1.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026F-1.csv",
+        "elections/I/I2023F-1.csv"
+      ]
+    },
+    {
+      "name": "洪健中",
+      "id": "91",
+      "type": "鄉鎮民代表",
+      "office": "烈嶼鄉民代表",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2018E.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026E.csv",
+        "elections/H/H2022E.csv"
+      ]
+    },
+    {
+      "name": "林宜蘭",
+      "id": "67",
+      "type": "鄉鎮民代表",
+      "office": "烈嶼鄉民代表",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "落選",
+        "sources": [
+          "elections/H/H2018E.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026E.csv",
+        "elections/H/H2022E.csv"
+      ]
+    },
+    {
+      "name": "蔡福春",
+      "id": "283",
+      "type": "鄉鎮民代表",
+      "office": "烏坵鄉民代表",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2018F.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026F.csv",
+        "elections/H/H2022F.csv"
+      ]
+    },
+    {
+      "name": "蔡連進",
+      "id": "281",
+      "type": "鄉鎮民代表",
+      "office": "金沙鎮民代表",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "落選",
+        "sources": [
+          "elections/H/H2018D.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026D.csv",
+        "elections/H/H2022D.csv"
+      ]
+    },
+    {
+      "name": "李志鴻",
+      "id": "34",
+      "type": "鄉鎮民代表",
+      "office": "金湖鎮民代表",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2018C.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026C.csv",
+        "elections/H/H2022C.csv"
+      ]
+    },
+    {
+      "name": "陳威彰",
+      "id": "197",
+      "type": "鄉鎮民代表",
+      "office": "金湖鎮民代表",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2018C.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026C.csv",
+        "elections/H/H2022C.csv"
+      ]
+    },
+    {
+      "name": "陳尤莉",
+      "id": "167",
+      "type": "鄉鎮民代表",
+      "office": "金寧鄉民代表",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2018B.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026B.csv",
+        "elections/H/H2022B.csv"
+      ]
+    },
+    {
+      "name": "李俊龍",
+      "id": "38",
+      "type": "鄉鎮民代表",
+      "office": "金寧鄉民代表",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2018B.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026B.csv",
+        "elections/H/H2022B.csv"
+      ]
+    },
+    {
+      "name": "蔡宗儒",
+      "id": "274",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2018A.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026A.csv",
+        "elections/H/H2022A.csv"
+      ]
+    },
+    {
+      "name": "蔡金照",
+      "id": "322",
+      "type": "鄉鎮長",
+      "office": "烏坵鄉長",
+      "count": 2,
+      "years": [
+        2023,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/G/G2022F.csv"
+        ]
+      },
+      "sources": [
+        "elections/G/G2026F.csv",
+        "elections/G/G2023F.csv"
+      ]
+    },
+    {
+      "name": "陳錦偉",
+      "id": "216",
+      "type": "縣議員",
+      "office": "縣議員第2選區",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2018-D3.csv",
+          "elections/F/F2018-D2.csv",
+          "elections/F/F2018-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv"
+      ]
+    },
+    {
+      "name": "王國代",
+      "id": "7",
+      "type": "縣議員",
+      "office": "縣議員第2選區",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2018-D3.csv",
+          "elections/F/F2018-D2.csv",
+          "elections/F/F2018-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv"
+      ]
+    },
+    {
+      "name": "楊育菡",
+      "id": "240",
+      "type": "縣議員",
+      "office": "縣議員第2選區",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2018-D3.csv",
+          "elections/F/F2018-D2.csv",
+          "elections/F/F2018-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv"
+      ]
+    },
+    {
+      "name": "許大鴻",
+      "id": "147",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2018-D3.csv",
+          "elections/F/F2018-D2.csv",
+          "elections/F/F2018-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv"
+      ]
+    },
+    {
+      "name": "蔡其雍",
+      "id": "273",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2018-D3.csv",
+          "elections/F/F2018-D2.csv",
+          "elections/F/F2018-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv"
+      ]
+    },
+    {
+      "name": "陳泱瑚",
+      "id": "194",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 2,
+      "years": [
+        2022,
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2018,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2018-D3.csv",
+          "elections/F/F2018-D2.csv",
+          "elections/F/F2018-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv",
+        "elections/F/F2022-D3.csv",
+        "elections/F/F2022-D2.csv",
+        "elections/F/F2022-D1.csv"
+      ]
+    },
+    {
+      "name": "許丕肯",
+      "id": "149",
+      "type": "村里長",
+      "office": "金城鎮南門里長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "落選",
+        "sources": [
+          "elections/I/I2022A-2.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026A-2.csv"
+      ]
+    },
+    {
+      "name": "黃文麟",
+      "id": "223",
+      "type": "村里長",
+      "office": "金城鎮古城里長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2022A-7.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026A-7.csv"
+      ]
+    },
+    {
+      "name": "楊益嘉",
+      "id": "609",
+      "type": "村里長",
+      "office": "金寧鄉湖埔村長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2022B-3.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026B-3.csv"
+      ]
+    },
+    {
+      "name": "翁文奧",
+      "id": "112",
+      "type": "村里長",
+      "office": "金寧鄉盤山村長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2022B-5.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026B-5.csv"
+      ]
+    },
+    {
+      "name": "呂長春",
+      "id": "605",
+      "type": "村里長",
+      "office": "金湖鎮蓮庵里長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2022C-4.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026C-4.csv"
+      ]
+    },
+    {
+      "name": "吳志鵬",
+      "id": "604",
+      "type": "村里長",
+      "office": "金湖鎮料羅里長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2022C-5.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026C-5.csv"
+      ]
+    },
+    {
+      "name": "張義侖",
+      "id": "595",
+      "type": "村里長",
+      "office": "金沙鎮汶沙里長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2022D-1.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026D-1.csv"
+      ]
+    },
+    {
+      "name": "陳嘉彬",
+      "id": "396",
+      "type": "村里長",
+      "office": "金沙鎮何斗里長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "落選",
+        "sources": [
+          "elections/I/I2022D-2.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026D-2.csv"
+      ]
+    },
+    {
+      "name": "吳嘉翔",
+      "id": "389",
+      "type": "村里長",
+      "office": "金沙鎮大洋里長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2024,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/I/I2024D-7.csv"
+        ]
+      },
+      "sources": [
+        "elections/I/I2026D-7.csv"
+      ]
+    },
+    {
+      "name": "陳家揚",
+      "id": "201",
+      "type": "鄉鎮民代表",
+      "office": "烈嶼鄉民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "落選",
+        "sources": [
+          "elections/H/H2022E.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026E.csv"
+      ]
+    },
+    {
+      "name": "朱興勇",
+      "id": "588",
+      "type": "鄉鎮民代表",
+      "office": "烏坵鄉民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022F.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026F.csv"
+      ]
+    },
+    {
+      "name": "吳逸安",
+      "id": "589",
+      "type": "鄉鎮民代表",
+      "office": "烏坵鄉民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022F.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026F.csv"
+      ]
+    },
+    {
+      "name": "吳有家",
+      "id": "17",
+      "type": "鄉鎮民代表",
+      "office": "金沙鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022D.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026D.csv"
+      ]
+    },
+    {
+      "name": "呂珮瑋",
+      "id": "585",
+      "type": "鄉鎮民代表",
+      "office": "金沙鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022D.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026D.csv"
+      ]
+    },
+    {
+      "name": "蔡在福",
+      "id": "580",
+      "type": "鄉鎮民代表",
+      "office": "金湖鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022C.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026C.csv"
+      ]
+    },
+    {
+      "name": "蔡建立",
+      "id": "315",
+      "type": "鄉鎮民代表",
+      "office": "金湖鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022C.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026C.csv"
+      ]
+    },
+    {
+      "name": "陳文顧",
+      "id": "169",
+      "type": "鄉鎮民代表",
+      "office": "金湖鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022C.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026C.csv"
+      ]
+    },
+    {
+      "name": "陳世宏",
+      "id": "582",
+      "type": "鄉鎮民代表",
+      "office": "金湖鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022C.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026C.csv"
+      ]
+    },
+    {
+      "name": "李英",
+      "id": "575",
+      "type": "鄉鎮民代表",
+      "office": "金寧鄉民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022B.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026B.csv"
+      ]
+    },
+    {
+      "name": "鍾尚志",
+      "id": "298",
+      "type": "鄉鎮民代表",
+      "office": "金寧鄉民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "落選",
+        "sources": [
+          "elections/H/H2022B.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026B.csv"
+      ]
+    },
+    {
+      "name": "汪松威",
+      "id": "54",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "落選",
+        "sources": [
+          "elections/H/H2022A.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026A.csv"
+      ]
+    },
+    {
+      "name": "陳世耀",
+      "id": "566",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022A.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026A.csv"
+      ]
+    },
+    {
+      "name": "莊嘉銘",
+      "id": "145",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "落選",
+        "sources": [
+          "elections/H/H2022A.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026A.csv"
+      ]
+    },
+    {
+      "name": "陳勁豪",
+      "id": "568",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022A.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026A.csv"
+      ]
+    },
+    {
+      "name": "黃意博",
+      "id": "569",
+      "type": "鄉鎮民代表",
+      "office": "金城鎮民代表",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/H/H2022A.csv"
+        ]
+      },
+      "sources": [
+        "elections/H/H2026A.csv"
+      ]
+    },
+    {
+      "name": "洪鴻斌",
+      "id": "99",
+      "type": "鄉鎮長",
+      "office": "烈嶼鄉長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/G/G2022E.csv"
+        ]
+      },
+      "sources": [
+        "elections/G/G2026E.csv"
+      ]
+    },
+    {
+      "name": "王石堆",
+      "id": "4",
+      "type": "鄉鎮長",
+      "office": "金沙鎮長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/G/G2022D.csv"
+        ]
+      },
+      "sources": [
+        "elections/G/G2026D.csv"
+      ]
+    },
+    {
+      "name": "蔡乃靖",
+      "id": "266",
+      "type": "鄉鎮長",
+      "office": "金湖鎮長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/G/G2022C.csv"
+        ]
+      },
+      "sources": [
+        "elections/G/G2026C.csv"
+      ]
+    },
+    {
+      "name": "陳成泉",
+      "id": "180",
+      "type": "鄉鎮長",
+      "office": "金寧鄉長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "落選",
+        "sources": [
+          "elections/G/G2022B.csv"
+        ]
+      },
+      "sources": [
+        "elections/G/G2026B.csv"
+      ]
+    },
+    {
+      "name": "許燕輝",
+      "id": "159",
+      "type": "鄉鎮長",
+      "office": "金城鎮長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/G/G2022A.csv"
+        ]
+      },
+      "sources": [
+        "elections/G/G2026A.csv"
+      ]
+    },
+    {
+      "name": "陳玉珍",
+      "id": "176",
+      "type": "縣長",
+      "office": "縣長",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/E/E2022.csv"
+        ]
+      },
+      "sources": [
+        "elections/E/E2026.csv"
+      ]
+    },
+    {
+      "name": "洪若珊",
+      "id": "88",
+      "type": "縣議員",
+      "office": "縣議員第3選區",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2022-D3.csv",
+          "elections/F/F2022-D2.csv",
+          "elections/F/F2022-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv"
+      ]
+    },
+    {
+      "name": "洪毓壕",
+      "id": "562",
+      "type": "縣議員",
+      "office": "縣議員第3選區",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2022-D3.csv",
+          "elections/F/F2022-D2.csv",
+          "elections/F/F2022-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv"
+      ]
+    },
+    {
+      "name": "李文益",
+      "id": "557",
+      "type": "縣議員",
+      "office": "縣議員第2選區",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2022-D3.csv",
+          "elections/F/F2022-D2.csv",
+          "elections/F/F2022-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv"
+      ]
+    },
+    {
+      "name": "陳麒翔",
+      "id": "559",
+      "type": "縣議員",
+      "office": "縣議員第2選區",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2022-D3.csv",
+          "elections/F/F2022-D2.csv",
+          "elections/F/F2022-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv"
+      ]
+    },
+    {
+      "name": "許玉仙",
+      "id": "549",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2022-D3.csv",
+          "elections/F/F2022-D2.csv",
+          "elections/F/F2022-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv"
+      ]
+    },
+    {
+      "name": "楊霈璿",
+      "id": "250",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "落選",
+        "sources": [
+          "elections/F/F2022-D3.csv",
+          "elections/F/F2022-D2.csv",
+          "elections/F/F2022-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv"
+      ]
+    },
+    {
+      "name": "董家瑋",
+      "id": "553",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2022-D3.csv",
+          "elections/F/F2022-D2.csv",
+          "elections/F/F2022-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv"
+      ]
+    },
+    {
+      "name": "莊勝騏",
+      "id": "554",
+      "type": "縣議員",
+      "office": "縣議員第1選區",
+      "count": 1,
+      "years": [
+        2026
+      ],
+      "lowerBound": false,
+      "earliestIncumbent": false,
+      "stop": {
+        "year": 2022,
+        "reason": "該屆未列為當選者，且候選人名單未見本人",
+        "sources": [
+          "elections/F/F2022-D3.csv",
+          "elections/F/F2022-D2.csv",
+          "elections/F/F2022-D1.csv"
+        ]
+      },
+      "sources": [
+        "elections/F/F2026-D3.csv",
+        "elections/F/F2026-D2.csv",
+        "elections/F/F2026-D1.csv"
+      ]
+    }
+  ]
+}
